@@ -1,4 +1,4 @@
-# 
+# Enhance your NFT trading with advanced NFT Rarity Sniper for nft mint bot | trailing-stop & multi-chain-support, the #1 nft mint bot. Includes trailing-stop and
 
 
 
